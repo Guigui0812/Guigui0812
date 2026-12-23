@@ -10,7 +10,7 @@ I'm a **Google Cloud Certified – Associate Cloud Engineer** with a **Platform 
 - 🤖 **AI platforms**: building and running LLM apps and agents on **Vertex AI** and **LangChain**, including an AI code-review agent (skills + RAG on internal standards)
 - 💥 **Chaos engineering**: making Kubernetes platforms more resilient through fault injection with **LitmusChaos**
 
-My background combines **SysOps** and **development**, so I automate everything I run.
+My background combines **SysOps** and **Software Engineering**, so I automate everything I run.
 
 ## 🔧 Main tools and technologies
 
