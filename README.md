@@ -33,3 +33,4 @@ My background combines **SysOps** and **development**, so I automate everything 
 - ✅ **[litmuschaos/litmus-python](https://github.com/litmuschaos/litmus-python/pull/54)**: AWS AZ chaos experiment refactored to support ELBv2 load balancers through boto3 *(chaos engineering)*
 - ✅ **[ansible-collections/community.general](https://github.com/ansible-collections/community.general/pull/12611)**: documentation fix for the `pvresize` example in the `lvg` module *(docs)*
 - 🔄 **[litmuschaos/litmus-helm](https://github.com/litmuschaos/litmus-helm/pull/489)**: Helm templates for the Dex auth server *(chaos engineering, in review)*
+- ✅ **[helmforgedev/charts](https://github.com/helmforgedev/charts/pull/2621)**: allow omitting podSecurityContext.fsGroup in the MongoDB Helm chart for OpenShift restricted-v2 SCC compatibility (Helm / OpenShift)
